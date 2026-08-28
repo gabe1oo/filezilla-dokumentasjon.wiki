@@ -9,7 +9,7 @@ Dette er hvordan du installerer du FileZilla
 * Gå til FileZilla-prosjektet og trykk på nedlastingssiden for klienten
 * Velg riktig versjon for din datamaskin
 
-[DownloadFilezilla](https://wiki.filezilla-project.org/wiki/images/d/dd/Download_block.png)
+![DownloadFilezilla](https://wiki.filezilla-project.org/wiki/images/d/dd/Download_block.png)
 
 ## 2. Installasjon
 
