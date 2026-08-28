@@ -26,5 +26,7 @@ Dette er hvordan du installerer du FileZilla
 
 ## 4. Kilder
 
+* Kilder som jeg har brukt for å lage denne guiden!
+
 [Domainmirchi.com](https://domainmirchi.com/knowledgebase/4601/How-to-Install-the-FTP-Client-Filezilla-on-Windows.html?language=norwegian)
 [geeksforgeeks.org](https://www.geeksforgeeks.org/installation-guide/how-to-install-filezilla-on-windows/)
