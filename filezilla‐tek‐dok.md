@@ -1,5 +1,7 @@
 # Velkommen til en wiki om filezilla-dokumentasjon!
 
+![LogoFilezilla](https://en.wikipedia.org/wiki/FileZilla#/media/File:FileZilla_logo.svg)
+
 Dette er hvordan du installerer du FileZilla
 
 ## 1. Sikker nedlastning
