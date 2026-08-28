@@ -1,6 +1,6 @@
 # Velkommen til en wiki om filezilla-dokumentasjon!
 
-![LogoFilezilla](https://en.wikipedia.org/wiki/FileZilla#/media/File:FileZilla_logo.svg)
+![LogoFilezilla](https://upload.wikimedia.org/wikipedia/commons/0/01/FileZilla_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
 
 Dette er hvordan du installerer du FileZilla
 
